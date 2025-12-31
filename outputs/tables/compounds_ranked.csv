@@ -1,0 +1,31 @@
+Drug,Target,Related_Gene,pChEMBL,Phase,Evidence
+Bevacizumab,VEGFA,VEGFA,9.5,4,Anti-VEGF approved
+Aflibercept,VEGFA,VEGFA,9.8,4,VEGF trap
+Ramucirumab,VEGFR2,KDR,8.5,4,Anti-VEGFR2
+Tocilizumab,IL6R,IL6,8.5,4,RECOVERY trial
+Sarilumab,IL6R,IL6,8.8,4,Anti-IL6R
+Siltuximab,IL6,IL6,9.0,4,Direct anti-IL6
+Infliximab,TNF,TNF,9.2,4,Anti-TNF (caution in dengue)
+Etanercept,TNF,TNF,8.8,4,TNF decoy
+Eculizumab,C5,C5,9.5,4,Anti-C5 approved
+Ravulizumab,C5,C5,9.8,4,Long-acting anti-C5
+Avacopan,C5AR1,C5AR1,8.2,4,C5a receptor antagonist
+Baricitinib,JAK1/2,JAK2,7.8,4,COVID approval
+Ruxolitinib,JAK1/2,JAK2,7.5,4,MPN approved
+Tofacitinib,JAK1/2/3,JAK2,7.4,4,RA approved
+Anakinra,IL1R,IL1B,8.0,4,IL-1RA
+Canakinumab,IL1B,IL1B,9.3,4,Anti-IL1β
+MCC950,NLRP3,NLRP3,8.5,2,NLRP3 inhibitor
+Colchicine,NLRP3,NLRP3,5.8,4,COLCORONA trial
+Thrombomodulin,THBD,THBD,7.2,4,Approved Japan
+Antithrombin III,F3,F3,6.8,4,Anticoagulant
+Imatinib,PDGFR,TEK,7.5,4,Vascular stabilizer
+Bosentan,EDNRA,EDN1,7.8,4,ET receptor antagonist
+IVIG,FCGR,FCGR2A,6.0,4,Fc receptor saturation
+Atorvastatin,HMGCR,ICAM1,8.5,4,Endothelial protection
+Rosuvastatin,HMGCR,VCAM1,8.8,4,Anti-inflammatory
+Chloroquine,TLR7/9,TLR7,5.5,4,Antiviral (limited)
+Dexamethasone,GR,TNF,8.0,4,Controversial in dengue
+Methylprednisolone,GR,IL6,7.8,4,DSS trials mixed
+Celgosivir,alpha-glucosidase,IFNA1,6.5,2,CELADEN trial
+Balapiravir,RdRp,MX1,6.0,2,Direct antiviral

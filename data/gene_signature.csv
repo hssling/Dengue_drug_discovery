@@ -1,0 +1,56 @@
+Gene,Symbol,Pathway,Severity_Relevance,PubMed_Count,Druggability,Description
+VEGFA,VEGFA,vascular_leak,DHF/DSS,245,High,Vascular permeability factor
+ANGPT2,ANGPT2,vascular_leak,DHF/DSS,78,Moderate,Endothelial destabilizer
+TEK,TIE2,vascular_leak,DHF/DSS,45,Moderate,ANGPT receptor
+SDC1,SDC1,vascular_leak,DHF/DSS,52,Low,Glycocalyx marker (syndecan-1)
+KDR,VEGFR2,vascular_leak,DHF/DSS,125,High,VEGF receptor
+FLT1,VEGFR1,vascular_leak,DHF/DSS,65,Moderate,VEGF receptor decoy
+IL6,IL6,cytokine_storm,DHF/DSS,380,High,Proinflammatory cytokine
+TNF,TNF,cytokine_storm,DHF/DSS,420,High,Master inflammatory cytokine
+IL10,IL10,cytokine_storm,All,285,Moderate,Anti-inflammatory (paradoxical)
+IFNG,IFNG,cytokine_storm,DHF,195,Moderate,Th1 cytokine
+CCL2,MCP1,cytokine_storm,DHF/DSS,145,Moderate,Monocyte chemoattractant
+CXCL10,IP10,cytokine_storm,DHF,168,Moderate,IFN-induced chemokine
+IL1B,IL1B,cytokine_storm,DHF/DSS,265,High,Inflammasome product
+IL18,IL18,inflammasome,DHF/DSS,88,Moderate,Inflammasome cytokine
+NLRP3,NLRP3,inflammasome,DHF/DSS,95,High,Inflammasome sensor
+CASP1,CASP1,inflammasome,DHF/DSS,68,Moderate,Inflammasome effector
+GSDMD,GSDMD,inflammasome,DHF/DSS,35,Moderate,Pyroptosis executor
+F3,TF,coagulation,DHF/DSS,85,High,Tissue factor
+SERPINE1,PAI1,coagulation,DHF/DSS,92,Moderate,Fibrinolysis inhibitor
+THBD,TM,coagulation,DSS,58,Moderate,Thrombomodulin
+PROCR,EPCR,coagulation,DSS,42,Moderate,Protein C receptor
+VWF,VWF,coagulation,DHF/DSS,78,Low,Von Willebrand factor
+PLAT,tPA,coagulation,DHF,35,Moderate,Plasminogen activator
+C3,C3,complement,DHF/DSS,125,High,Complement central
+C5,C5,complement,DHF/DSS,98,High,Complement terminal
+CFH,CFH,complement,DHF,45,Moderate,Complement regulator
+CD55,DAF,complement,DHF,28,Low,Complement decay factor
+C5AR1,C5AR,complement,DHF/DSS,55,High,Anaphylatoxin receptor
+IFNA1,IFNA,type_i_ifn,DF,145,Moderate,Type I interferon
+IFNB1,IFNB,type_i_ifn,DF,125,Moderate,Type I interferon
+MX1,MX1,type_i_ifn,All,185,Low,Antiviral effector
+OAS1,OAS1,type_i_ifn,All,165,Low,Antiviral effector
+ISG15,ISG15,type_i_ifn,All,142,Low,ISGylation
+STAT1,STAT1,type_i_ifn,All,178,Moderate,IFN signaling
+STAT2,STAT2,type_i_ifn,All,95,Moderate,IFN signaling
+IRF3,IRF3,type_i_ifn,All,88,Low,IFN transcription factor
+IRF7,IRF7,type_i_ifn,All,75,Low,IFN transcription factor
+ICAM1,ICAM1,endothelial,DHF/DSS,145,Moderate,Leukocyte adhesion
+VCAM1,VCAM1,endothelial,DHF/DSS,98,Moderate,Leukocyte adhesion
+SELE,E-SEL,endothelial,DHF/DSS,65,Moderate,Leukocyte rolling
+PECAM1,CD31,endothelial,DHF/DSS,78,Low,Endothelial junction
+CDH5,VE-CAD,endothelial,DHF/DSS,55,Low,Adherens junction
+NOS3,eNOS,endothelial,DSS,88,Moderate,Nitric oxide synthase
+EDN1,ET1,endothelial,DSS,45,Moderate,Vasoconstrictor
+JAK2,JAK2,signaling,All,188,High,Cytokine signaling
+STAT3,STAT3,signaling,DHF/DSS,245,Moderate,IL-6 signaling
+SOCS1,SOCS1,signaling,All,65,Low,Negative regulator
+SOCS3,SOCS3,signaling,All,78,Low,Negative regulator
+TLR3,TLR3,pattern_recognition,All,125,Moderate,dsRNA sensor
+TLR7,TLR7,pattern_recognition,All,95,Moderate,ssRNA sensor
+RIG1,DDX58,pattern_recognition,All,142,Moderate,Cytosolic RNA sensor
+MDA5,IFIH1,pattern_recognition,All,118,Low,Cytosolic RNA sensor
+FCGR2A,CD32,antibody_response,DHF,85,Moderate,Fc receptor (ADE)
+FCGR1A,CD64,antibody_response,DHF,65,Moderate,Fc receptor (ADE)
+CD14,CD14,pattern_recognition,All,145,Moderate,LPS co-receptor

@@ -1,0 +1,59 @@
+# Dengue HDT Pipeline Configuration
+
+project:
+  name: "Dengue Host-Directed Therapy Pipeline"
+  author: "Dr. Siddalingaiah H S"
+  version: "1.0.0"
+  date: "2024-12-31"
+
+# Gene signature parameters
+gene_signature:
+  source: "Multi-GEO dengue transcriptomic meta-analysis"
+  total_genes: 55
+  pathways:
+    - vascular_leak
+    - cytokine_storm
+    - coagulation
+    - complement
+    - type_i_ifn
+    - inflammasome
+    - endothelial
+
+# Severity stratification
+severity:
+  - DF: "Dengue Fever (mild)"
+  - DHF: "Dengue Hemorrhagic Fever (severe)"
+  - DSS: "Dengue Shock Syndrome (critical)"
+
+# Database versions
+databases:
+  chembl: "v33"
+  opentargets: "24.09"
+  mygene: "v3"
+
+# Target prioritization weights
+scoring:
+  omics_strength: 0.35
+  opentargets_evidence: 0.25
+  druggability_proxy: 0.20
+  pathway_centrality: 0.10
+  replication: 0.10
+
+# GEO datasets
+geo_datasets:
+  - id: "GSE51808"
+    description: "Dengue severity spectrum (DF/DHF/DSS)"
+    samples: 56
+    platform: "Microarray"
+  - id: "GSE28405"
+    description: "Pediatric dengue Vietnam"
+    samples: 57
+    platform: "Microarray"
+  - id: "GSE18090"
+    description: "Acute dengue infection"
+    samples: 43
+    platform: "Microarray"
+  - id: "GSE38246"
+    description: "Dengue whole blood"
+    samples: 74
+    platform: "Microarray"
